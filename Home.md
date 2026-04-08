@@ -1,9 +1,9 @@
-🚂 Getting Started: Your First Logistics Network
+# 🚂 Getting Started: Your First Logistics Network
 Welcome to Create: Colony Logistics! Getting your high-tech Create factory to talk to your MineColonies citizens requires a bit of initial setup, but once it is running, you will have a fully automated supply chain.
 
 Follow this step-by-step guide to bridge the gap between your factory and your town.
 
-📋 Prerequisites: What You Need First
+## 📋 Prerequisites: What You Need First
 Before diving into the logistics network, make sure you have the foundations built:
 
 The Factory: A functioning Create Storage System or Factory. (Note: If you are using AE2, you must have an AE2 Bridge mod installed, such as Create: Applied Kinetics or Create Stock Bridge).
@@ -12,7 +12,7 @@ The Town: A functional MineColonies town with, at minimum, a Town Hall and a War
 
 ![alt](https://media.discordapp.net/attachments/300332156834807810/1491555812101984407/2026-04-08_22.41.48.png?ex=69d81f19&is=69d6cd99&hm=cdbb5618ffd595742cbb74e31f8f32cbc377746ccb643e07e853cc71eca84a23&=&format=webp&quality=lossless&width=1467&height=744)
 
-Phase 1: Building the Depot
+### Phase 1: Building the Depot
 Your logistics network needs a physical headquarters in your colony.
 
 1. Choose Your Depot
@@ -27,7 +27,7 @@ Once your Depot is built, right-click the Hut Block to open the GUI. Here, you n
 
 ![alt](https://media.discordapp.net/attachments/300332156834807810/1491555814052462783/2026-04-08_22.11.23.png?ex=69d81f19&is=69d6cd99&hm=dcc6c354f95b98ad959678d74448e073ed794ef3bd4eaca4f94d6dd97926a064&=&format=webp&quality=lossless&width=1467&height=744)
 
-Phase 2: The Digital Handshake
+### Phase 2: The Digital Handshake
 Now we need to physically link the Create Factory to the MineColonies Depot so they can share data.
 
 3. Link the Systems
@@ -41,7 +41,7 @@ If done correctly, the two systems are now digitally paired!
 
 ![alt](https://media.discordapp.net/attachments/300332156834807810/1491555815147176148/2026-04-08_22.12.53.png?ex=69d81f1a&is=69d6cd9a&hm=f5ba846f7f3cf0a6f284f000c51214d4ae14f920dfd755da01c4cce0e5cb9437&=&format=webp&quality=lossless&width=1467&height=744)
 
-Phase 3: Wiring the Factory (Create / AE2 Setup)
+### Phase 3: Wiring the Factory (Create / AE2 Setup)
 This is where you physically route the items onto and off of your trains.
 
 4. Set Up the Exporter (Sending Items to the Colony)
@@ -62,7 +62,7 @@ AE2 Bridge Users: Simply attach another Packager to a different side of your AE2
 
 ![alt](https://media.discordapp.net/attachments/300332156834807810/1491555852904042608/2026-04-08_22.45.11.png?ex=69d81f23&is=69d6cda3&hm=fe4d320ab29b77b02c4a4362dcd63ac2f8d97cf814c8a6d98aadd76eb47104d0&=&format=webp&quality=lossless&width=1467&height=744)
 
-Phase 4: Hiring the Crew!
+### Phase 4: Hiring the Crew!
 With the infrastructure built, it's time to hire your workers.
 
 6. Staff the Depot
@@ -76,11 +76,11 @@ When the Coordinator returns to the Freight Depot, they will officially process 
 
 ![alt](https://media.discordapp.net/attachments/300332156834807810/1491555853306826782/2026-04-08_22.47.04.png?ex=69d81f23&is=69d6cda3&hm=ea043feb369d780f8f8611fb85f7e751a4ff98b75ac89f71e51f7a28a814d7e9&=&format=webp&quality=lossless&width=1467&height=744)
 
-💡Tip: The "Colony First" Crafting Rule
+### 💡Tip: The "Colony First" Crafting Rule
 Your Logistics Coordinator is smart, and they won't steal jobs from your citizens!
 If your colony's workers (like the Blacksmith or Carpenter) already know how to craft a requested item (like a Pickaxe or a Bed), the Coordinator will not import the finished item from your factory. Instead, they will only order the raw materials (Iron, Wood, etc.) so your colonists can do the work themselves!
 
-📦Tip: Express Delivery Routing & Wildcards
+### 📦Tip: Express Delivery Routing & Wildcards
 Planning to use the Express Delivery feature? You need to prepare your Create factory to handle the special shipping labels! Because Express packages append exact coordinates to their address, you must use wildcards to ensure they don't get lost in transit:
 
 If using FrogPorts: Make sure to set your FrogPort's name to YourColonyName* (include the asterisk!). This tells the port to catch any package heading to that colony, regardless of the extra express coordinates.
@@ -89,7 +89,7 @@ If using Trains: If you are physically sorting packages on your belts using Crea
 
 (Note: You only need to worry about wildcards on the Create side of your factory. Your Packager Agents working in the colony are already trained to read Express labels perfectly!)
 
-🛑Tip: Railway Safety & The Track Clearance Item
+### 🛑Tip: Railway Safety & The Track Clearance Item
 MineColonies citizens and high-speed trains do not mix! To prevent tragic factory accidents, we've introduced the Track Clearance item.
 
 When placed down, it creates a completely invisible "ghost block" next to your railways. Players, trains, and standard mobs will pass right through it as if it is empty air, but your colonists' AI is hard-coded to see it as a solid, impassable wall! Use this to create invisible safety barriers around your curved tracks and busy intersections without ruining the beautiful aesthetic of your train yards.
