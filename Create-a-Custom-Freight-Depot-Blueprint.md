@@ -19,9 +19,9 @@ Before you scan the building, you must link the Item Vaults to the Freight Depot
 
 Shift + Right-Click the main Freight Depot block. This will activate the tagging mode.
 
-Select your first Item Vault and tag it as freight_input (this is where the Packer Agent will check for delivered Packages).
+Select only one of your vault blocks on your first Item Vault and tag it as freight_input (this is where the Packer Agent will check for delivered Packages).
 
-Select your second Item Vault and tag it as freight_output (this is where your Packer Agent will place packaged excess goods).
+Select only one of your vault blocks on your second Item Vault and tag it as freight_output (this is where your Packer Agent will place packaged excess goods).
 
 Along your platform where your Train will stop tag along the very edge with freight_platform (this is where your packager will stand to unload or load the trains).
 
