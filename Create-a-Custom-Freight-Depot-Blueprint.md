@@ -26,9 +26,7 @@ Select only one of your vault blocks on your second Item Vault and tag it as fre
 Along your platform where your Train will stop tag along the very edge with freight_platform (this is where your packager will stand to unload or load the trains).
 
 📐 3. Scan and Save
-Place the Anchor: Grab the Scan Tool from the Structurize mod. Place the Anchor Block at the bottom, front, left corner of your custom building (ensure the arrows point inward to cover the entire building).
-
-Select the Area: Highlight your entire building, making sure to include the Freight Depot block, both tagged Vaults, and your Racks.
+Grab the Scan Tool from the Structurize mod. Left click the front left corner of your custom building, place a block on the exact opposite corner at a block above your build, and then right click with the scan tool that block. If you then right click again it should place a box around your building.
 
 Save It: Save the scan with a clear name (e.g., my_style_freight_depot1).
 
