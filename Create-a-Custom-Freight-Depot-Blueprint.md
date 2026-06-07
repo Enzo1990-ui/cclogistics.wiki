@@ -17,7 +17,7 @@ The rest is up to you, How do you want to deliver your packages into the vault? 
 🏷️ 2. Tagging the Builds (Crucial Step!)
 Before you scan the building, you must link the Item Vaults to the Freight Depot so the mod knows which is which:
 
-Shift + Right-Click the main Freight Depot block. This will activate the tagging mode.
+Shift + Right-Click the main Freight Depot block with the structurize Tag tool. This will activate the tagging mode.
 
 Select only one of your vault blocks on your first Item Vault and tag it as freight_input (this is where the Packer Agent will check for delivered Packages).
 
