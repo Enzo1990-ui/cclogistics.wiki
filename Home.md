@@ -23,7 +23,9 @@ Which one do I choose? The "Train Depot" variant comes with a built-in Create tr
 ![alt](https://cdn.discordapp.com/attachments/300332156834807810/1491554831029244175/Train_Depot.png?ex=69d81e2f&is=69d6ccaf&hm=941b9e47c6db8dca33206b36599c9f123d4094fd363ce3cad650c8b6bf8ed9bd&)
 
 2. Configure the Network Names
-Once your Depot is built, right-click the Hut Block to open the GUI. Here, you need to set up the communication channels by entering the exact names for your Colony and your Create Network.
+Once your Depot is built, right-click the Hut Block to open the GUI. Here, you need to set up the communication by entering the exact names for your Colony and your Create Network. These names are for your reference, These are what the packages are going to be named for you route to destinations.
+
+Colonists will only interact with Packages that have their colony name on.
 
 ![alt](https://media.discordapp.net/attachments/300332156834807810/1491555814052462783/2026-04-08_22.11.23.png?ex=69d81f19&is=69d6cd99&hm=dcc6c354f95b98ad959678d74448e073ed794ef3bd4eaca4f94d6dd97926a064&=&format=webp&quality=lossless&width=1467&height=744)
 
