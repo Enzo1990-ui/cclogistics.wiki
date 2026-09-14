@@ -10,7 +10,6 @@ The Factory: A functioning Create Storage System or Factory. (Note: If you are u
 
 The Town: A functional MineColonies town with, at minimum, a Town Hall and a Warehouse.
 
-![alt](https://media.discordapp.net/attachments/300332156834807810/1491555812101984407/2026-04-08_22.41.48.png?ex=69d81f19&is=69d6cd99&hm=cdbb5618ffd595742cbb74e31f8f32cbc377746ccb643e07e853cc71eca84a23&=&format=webp&quality=lossless&width=1467&height=744)
 
 ### Phase 1: Building the Depot
 Your logistics network needs a physical headquarters in your colony.
@@ -20,14 +19,11 @@ Build either a Freight Depot or a Train Depot.
 
 Which one do I choose? The "Train Depot" variant comes with a built-in Create train station platform for easy integration. The standard "Freight Depot" does not, giving you the freedom to build your own custom railway setup nearby.
 
-![alt](https://cdn.discordapp.com/attachments/300332156834807810/1491554831029244175/Train_Depot.png?ex=69d81e2f&is=69d6ccaf&hm=941b9e47c6db8dca33206b36599c9f123d4094fd363ce3cad650c8b6bf8ed9bd&)
 
 2. Configure the Network Names
 Once your Depot is built, right-click the Hut Block to open the GUI. Here, you need to set up the communication by entering the exact names for your Colony and your Create Network. These names are for your reference, These are what the packages are going to be named for you route to destinations.
 
 Colonists will only interact with Packages that have their colony name on.
-
-![alt](https://media.discordapp.net/attachments/300332156834807810/1491555814052462783/2026-04-08_22.11.23.png?ex=69d81f19&is=69d6cd99&hm=dcc6c354f95b98ad959678d74448e073ed794ef3bd4eaca4f94d6dd97926a064&=&format=webp&quality=lossless&width=1467&height=744)
 
 ### Phase 2: The Digital Handshake
 Now we need to physically link the Create Factory to the MineColonies Depot so they can share data.
@@ -41,7 +37,6 @@ Shift + Right-Click the Freight Depot Hut Block at your colony.
 
 If done correctly, the two systems are now digitally paired!
 
-![alt](https://media.discordapp.net/attachments/300332156834807810/1491555815147176148/2026-04-08_22.12.53.png?ex=69d81f1a&is=69d6cd9a&hm=f5ba846f7f3cf0a6f284f000c51214d4ae14f920dfd755da01c4cce0e5cb9437&=&format=webp&quality=lossless&width=1467&height=744)
 
 ### Phase 3: Wiring the Factory (Create / AE2 Setup)
 This is where you physically route the items onto and off of your trains.
@@ -52,7 +47,6 @@ Standard Create: Hook up a Create Packager with a Stock Link attached. Feed the 
 
 AE2 Bridge Users: Attach your Packager directly to your AE2 Bridge block, making sure a Stock Ticker is also attached. Route the output to your train.
 
-![alt](https://media.discordapp.net/attachments/300332156834807810/1491555852212109372/2026-04-08_22.43.21.png?ex=69d81f22&is=69d6cda2&hm=a5d29b69001e3a219a3678ae0fd98b935c7891b029657aa05eb91f2ab65710a9&=&format=webp&quality=lossless&width=1467&height=744)
 
 5. Set Up the Importer (Receiving Items from the Colony)
 
@@ -62,7 +56,6 @@ The Filter Rule: You MUST put a Package Filter on this extracting belt named aft
 
 AE2 Bridge Users: Simply attach another Packager to a different side of your AE2 Bridge block (or build a second Bridge block) and feed the train's output into it.
 
-![alt](https://media.discordapp.net/attachments/300332156834807810/1491555852904042608/2026-04-08_22.45.11.png?ex=69d81f23&is=69d6cda3&hm=fe4d320ab29b77b02c4a4362dcd63ac2f8d97cf814c8a6d98aadd76eb47104d0&=&format=webp&quality=lossless&width=1467&height=744)
 
 ### Phase 4: Hiring the Crew!
 With the infrastructure built, it's time to hire your workers.
@@ -76,7 +69,6 @@ Freight Depot ➔ Town Hall ➔ Warehouse ➔ Freight Depot
 
 When the Coordinator returns to the Freight Depot, they will officially process the colony's requests against your Create network's inventory. Note: They will only order items that you currently have in stock in your factory. If you are out of an item, they will wait until you manufacture more.
 
-![alt](https://media.discordapp.net/attachments/300332156834807810/1491555853306826782/2026-04-08_22.47.04.png?ex=69d81f23&is=69d6cda3&hm=ea043feb369d780f8f8611fb85f7e751a4ff98b75ac89f71e51f7a28a814d7e9&=&format=webp&quality=lossless&width=1467&height=744)
 
 ### 💡Tip: The "Colony First" Crafting Rule
 Your Logistics Coordinator is smart, and they won't steal jobs from your citizens!
